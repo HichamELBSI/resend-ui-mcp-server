@@ -1,0 +1,43 @@
+* {
+    stroke: white !important;
+    color: white !important;
+}
+
+.ql-picker-item {
+    color: black !important;
+}
+
+input {
+    padding: 4px 8px;
+    border-radius: 2px;
+    border: 1px solid #828282;
+    cursor: pointer;
+    width: 100%;
+}
+
+label {
+    min-width: 100px;
+    width: 100px;
+    display: inline-block;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 10px;
+    padding-bottom: 10px;
+}
+
+.link-button {
+    display: inline-block;
+    width: fit-content;
+    text-decoration: underline;
+    cursor: pointer;
+    margin-right: 10px;
+}
